@@ -73,5 +73,5 @@ Gear Lever can automatically resolve wildcard update URLs from GitHub releases s
 - Your system's graphics drivers still provide the actual OpenGL/Vulkan implementation.
 
 ## 📅 Release Status
-- **⏳ Last Released On**: 2026-12-29 00:06:20 UTC
-- **🔄 Last Run**: 2026-12-29 00:06:20 UTC
+- **⏳ Last Released On**: 2026-12-29 01:19:31 UTC
+- **🔄 Last Run**: 2026-12-29 01:19:31 UTC
